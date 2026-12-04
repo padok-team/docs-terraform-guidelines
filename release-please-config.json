@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "include-component-in-tag": false,
+  "packages": {
+    ".": {
+      "extra-files": [
+        {
+          "jsonpath": "$.version",
+          "path": ".claude-plugin/plugin.json",
+          "type": "json"
+        },
+        {
+          "jsonpath": "$.plugins[*].version",
+          "path": ".claude-plugin/marketplace.json",
+          "type": "json"
+        }
+      ],
+      "release-type": "simple"
+    }
+  }
+}
